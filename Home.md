@@ -1,0 +1,1 @@
+This tool can help: https://github.com/FGRibreau/jsobjectdif
